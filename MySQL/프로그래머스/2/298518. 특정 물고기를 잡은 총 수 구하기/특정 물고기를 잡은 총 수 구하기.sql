@@ -7,6 +7,6 @@ with bass_snapper as (
 select count(*)
 from fish_info
 where fish_type in (
-    select fish_type
+    select *
     from bass_snapper
 )
