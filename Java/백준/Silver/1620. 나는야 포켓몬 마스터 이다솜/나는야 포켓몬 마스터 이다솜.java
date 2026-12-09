@@ -4,6 +4,7 @@ import java.io.*;
 public class Main {
     public static void main(String[] args) throws IOException {
       BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+      BufferedWriter bw = new BufferedWriter(new OutputStreamWriter(System.out));
       HashMap<String, String> hm = new HashMap<>();
       StringTokenizer st = new StringTokenizer(br.readLine());
       int N = Integer.parseInt(st.nextToken());
@@ -15,7 +16,8 @@ public class Main {
       }
       for(int i = 0; i < M; i++){
         String question = br.readLine();
-        System.out.println(hm.get(question));
+        bw.write(hm.get(question) + "\n");
       }
+      bw.flush();
     }
 }
